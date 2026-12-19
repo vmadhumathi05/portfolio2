@@ -1,0 +1,1208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madhumathi V — AI &amp; Data Science Student | Aspiring Software Developer</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Madhumathi V, a second-year B.Tech Artificial Intelligence and Data Science student from India passionate about thoughtful software, algorithms, and open source."
+    />
+    <meta
+      property="og:title"
+      content="Madhumathi V — AI &amp; Data Science Student | Aspiring Software Developer"
+    />
+    <meta
+      property="og:description"
+      content="Personal portfolio showcasing projects, technical skills, hackathon achievements, and coding profiles of Madhumathi V."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F8F7FC" id="meta-theme-color" />
+
+    <!-- Fonts matching the Stitch design system -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Mono:wght@500&family=Wix+Madefor+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before first paint to prevent flash of wrong theme -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            document.documentElement.classList.add('dark');
+            var meta = document.getElementById('meta-theme-color');
+            if (meta) meta.setAttribute('content', '#15152B');
+          }
+        } catch (e) {
+          /* Ignore storage access errors in restricted environments */
+        }
+      })();
+    </script>
+
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="page-shell">
+      <!-- Subtle decorative background glows matching Stitch layout -->
+      <div class="bg-orb bg-orb--top-right" aria-hidden="true"></div>
+      <div class="bg-orb bg-orb--mid-left" aria-hidden="true"></div>
+
+      <!-- Sticky Header Navigation -->
+      <header class="site-header" id="site-header">
+        <div class="container site-header__inner">
+          <a href="#hero" class="brand" aria-label="Madhumathi V — back to top">
+            <span class="brand__mark" aria-hidden="true">M</span>
+            <span class="brand__name">Madhumathi V</span>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-desktop" aria-label="Primary navigation">
+            <a href="#about" class="nav-link" data-nav-link>About</a>
+            <a href="#skills" class="nav-link" data-nav-link>Skills</a>
+            <a href="#projects" class="nav-link" data-nav-link>Projects</a>
+            <a href="#achievements" class="nav-link" data-nav-link>Achievements</a>
+            <a href="#profiles" class="nav-link" data-nav-link>Profiles</a>
+            <a href="#contact" class="nav-link" data-nav-link>Contact</a>
+          </nav>
+
+          <!-- Header Controls -->
+          <div class="header-actions">
+            <button
+              id="theme-toggle"
+              class="icon-btn"
+              type="button"
+              aria-label="Switch to dark theme"
+              aria-pressed="false"
+            >
+              <!-- Moon icon (shown in light mode) -->
+              <svg
+                class="icon icon-moon"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+              </svg>
+              <!-- Sun icon (shown in dark mode) -->
+              <svg
+                class="icon icon-sun"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2" />
+                <path d="M12 20v2" />
+                <path d="m4.93 4.93 1.41 1.41" />
+                <path d="m17.66 17.66 1.41 1.41" />
+                <path d="M2 12h2" />
+                <path d="M20 12h2" />
+                <path d="m6.34 17.66-1.41 1.41" />
+                <path d="m19.07 4.93-1.41 1.41" />
+              </svg>
+            </button>
+
+            <button
+              id="mobile-menu-toggle"
+              class="icon-btn mobile-only"
+              type="button"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+            >
+              <!-- Menu icon -->
+              <svg
+                class="icon icon-menu"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+              </svg>
+              <!-- Close icon -->
+              <svg
+                class="icon icon-close"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <nav
+          id="mobile-menu"
+          class="nav-mobile"
+          aria-label="Mobile navigation"
+          hidden
+        >
+          <div class="container nav-mobile__list">
+            <a href="#about" class="nav-mobile__link" data-mobile-nav-link>About</a>
+            <a href="#skills" class="nav-mobile__link" data-mobile-nav-link>Skills</a>
+            <a href="#projects" class="nav-mobile__link" data-mobile-nav-link>Projects</a>
+            <a href="#achievements" class="nav-mobile__link" data-mobile-nav-link>Achievements</a>
+            <a href="#profiles" class="nav-mobile__link" data-mobile-nav-link>Profiles</a>
+            <a href="#contact" class="nav-mobile__link" data-mobile-nav-link>Contact</a>
+          </div>
+        </nav>
+      </header>
+
+      <main id="main-content" class="main-content">
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero" aria-labelledby="hero-title">
+          <div class="container">
+            <div class="hero__content reveal">
+              <h1 id="hero-title" class="hero__title">Hi, I&rsquo;m Madhumathi.</h1>
+              <p class="hero__role">
+                AI &amp; Data Science Student | Aspiring Software Developer
+              </p>
+              <p class="hero__description">
+                I&rsquo;m a second-year B.Tech Artificial Intelligence and Data Science student
+                from India, passionate about building thoughtful software, solving algorithmic
+                problems, and exploring how intelligent systems can make everyday tools more
+                helpful.
+              </p>
+
+              <div class="hero__actions">
+                <a href="#projects" class="btn btn--primary">
+                  <span>Explore My Work</span>
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 5v14" />
+                    <path d="m19 12-7 7-7-7" />
+                  </svg>
+                </a>
+                <a href="#contact" class="btn btn--secondary">
+                  <span>Get In Touch</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section id="about" class="section" aria-labelledby="about-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <h2 id="about-title" class="section__title">About Me</h2>
+            </div>
+
+            <div class="about-grid">
+              <div class="about-grid__bio reveal">
+                <p class="text-lead">
+                  I enjoy bridging analytical thinking with clean software engineering. Whether
+                  I am designing a responsive web interface or breaking down a data structures
+                  problem, I care deeply about clarity, reliability, and user experience.
+                </p>
+                <p class="text-muted">
+                  Outside coursework, I contribute to open-source communities, build practical
+                  prototypes that solve everyday student challenges, and steadily sharpen my
+                  problem-solving foundations through competitive programming and collaborative
+                  hackathons.
+                </p>
+
+                <div class="interests-block">
+                  <h3 class="subheading">Core Interests</h3>
+                  <ul class="chip-list" aria-label="Core interests">
+                    <li class="chip chip--accent">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                        <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                        <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+                      </svg>
+                      <span>Artificial Intelligence</span>
+                    </li>
+                    <li class="chip chip--accent">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <polyline points="16 18 22 12 16 6" />
+                        <polyline points="8 6 2 12 8 18" />
+                      </svg>
+                      <span>Web Development</span>
+                    </li>
+                    <li class="chip chip--accent">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                        <circle cx="9" cy="7" r="4" />
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                      </svg>
+                      <span>Open Source</span>
+                    </li>
+                    <li class="chip chip--accent">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M19.439 7.85c-.049.322.059.648.289.878l1.568 1.568c.47.47.706 1.087.706 1.704s-.235 1.233-.706 1.704l-1.611 1.611a.98.98 0 0 1-.837.276c-.47-.07-.802-.48-.968-.925a2.501 2.501 0 1 0-3.214 3.214c.446.166.855.497.925.968a.979.979 0 0 1-.276.837l-1.61 1.61a2.404 2.404 0 0 1-1.705.707 2.402 2.402 0 0 1-1.704-.706l-1.568-1.568a1.026 1.026 0 0 0-.877-.29c-.493.074-.84.504-1.02.968a2.5 2.5 0 1 1-3.237-3.237c.464-.18.894-.527.967-1.02a1.026 1.026 0 0 0-.289-.877l-1.568-1.568A2.402 2.402 0 0 1 1.998 12c0-.617.236-1.234.706-1.704L4.23 8.77c.24-.24.581-.353.917-.303.515.077.877.528 1.073 1.01a2.5 2.5 0 1 0 3.259-3.259c-.482-.196-.933-.558-1.01-1.073-.05-.336.062-.676.303-.917l1.525-1.525A2.402 2.402 0 0 1 12 1.998c.617 0 1.234.236 1.704.706l1.568 1.568c.23.23.556.338.877.29.493-.074.84-.504 1.02-.968a2.5 2.5 0 1 1 3.237 3.237c-.464.18-.894.527-.967 1.02Z" />
+                      </svg>
+                      <span>Problem Solving</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="about-grid__education reveal">
+                <article class="card education-card">
+                  <header class="education-card__header">
+                    <div>
+                      <p class="eyebrow">Education</p>
+                      <h3 class="card__title">
+                        B.Tech in Artificial Intelligence &amp; Data Science
+                      </h3>
+                    </div>
+                    <span class="icon-badge icon-badge--soft" aria-hidden="true">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                        <path d="M22 10v6" />
+                        <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                      </svg>
+                    </span>
+                  </header>
+
+                  <p class="text-muted">Second-Year Undergraduate &middot; India</p>
+
+                  <div class="education-card__divider">
+                    <p class="label-strong">Relevant Focus</p>
+                    <p class="text-muted">
+                      Data Structures &amp; Algorithms, Object-Oriented Programming, Database
+                      Management Systems, and Statistical Foundations for AI.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TECHNICAL SKILLS SECTION -->
+        <section
+          id="skills"
+          class="section section--tinted"
+          aria-labelledby="skills-title"
+        >
+          <div class="container">
+            <div class="section__header reveal">
+              <h2 id="skills-title" class="section__title">Technical Skills</h2>
+              <p class="section__subtitle">
+                Languages, web technologies, database tools, and computer science fundamentals
+                I work with regularly.
+              </p>
+            </div>
+
+            <div class="skills-grid">
+              <!-- Programming -->
+              <article class="card card--lift skill-card reveal">
+                <div>
+                  <span class="icon-badge icon-badge--accent" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="4 17 10 11 4 5" />
+                      <line x1="12" x2="20" y1="19" y2="19" />
+                    </svg>
+                  </span>
+                  <h3 class="card__title">Programming</h3>
+                  <p class="text-muted">
+                    Core languages for systems logic, scripting, and object-oriented builds.
+                  </p>
+                </div>
+                <ul class="chip-list" aria-label="Programming languages">
+                  <li class="chip chip--neutral">C</li>
+                  <li class="chip chip--neutral">Python</li>
+                  <li class="chip chip--neutral">Java</li>
+                </ul>
+              </article>
+
+              <!-- Web -->
+              <article class="card card--lift skill-card reveal">
+                <div>
+                  <span class="icon-badge icon-badge--accent" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                      <path d="M2 12h20" />
+                    </svg>
+                  </span>
+                  <h3 class="card__title">Web</h3>
+                  <p class="text-muted">
+                    Semantic structure, responsive styling, and client-side interactivity.
+                  </p>
+                </div>
+                <ul class="chip-list" aria-label="Web technologies">
+                  <li class="chip chip--neutral">HTML</li>
+                  <li class="chip chip--neutral">CSS</li>
+                  <li class="chip chip--neutral">JavaScript</li>
+                </ul>
+              </article>
+
+              <!-- Database -->
+              <article class="card card--lift skill-card reveal">
+                <div>
+                  <span class="icon-badge icon-badge--accent" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <ellipse cx="12" cy="5" rx="9" ry="3" />
+                      <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                      <path d="M3 12a9 3 0 0 0 18 0" />
+                    </svg>
+                  </span>
+                  <h3 class="card__title">Database</h3>
+                  <p class="text-muted">
+                    Relational schema design, querying, and structured data modeling.
+                  </p>
+                </div>
+                <ul class="chip-list" aria-label="Database technologies">
+                  <li class="chip chip--neutral">SQL</li>
+                </ul>
+              </article>
+
+              <!-- Concepts -->
+              <article class="card card--lift skill-card reveal">
+                <div>
+                  <span class="icon-badge icon-badge--accent" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="16" y="16" width="6" height="6" rx="1" />
+                      <rect x="2" y="16" width="6" height="6" rx="1" />
+                      <rect x="9" y="2" width="6" height="6" rx="1" />
+                      <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+                      <path d="M12 12V8" />
+                    </svg>
+                  </span>
+                  <h3 class="card__title">Concepts</h3>
+                  <p class="text-muted">
+                    Analytical foundations for writing efficient, maintainable code.
+                  </p>
+                </div>
+                <ul class="chip-list" aria-label="Core computer science concepts">
+                  <li class="chip chip--neutral">Data Structures &amp; Algorithms</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- FEATURED PROJECTS SECTION -->
+        <section id="projects" class="section" aria-labelledby="projects-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <h2 id="projects-title" class="section__title">Featured Projects</h2>
+              <p class="section__subtitle">
+                Selected builds exploring AI-assisted education and practical personal finance
+                tools.
+              </p>
+            </div>
+
+            <div class="projects-grid">
+              <!-- Project 1 -->
+              <article class="card card--lift project-card reveal">
+                <div class="project-card__top">
+                  <div class="project-card__media">
+                    <img
+                      src="/src/assets/images/project_robot_tutor_1797703133500.jpg"
+                      alt="Illustration of a friendly white and lavender AI robot tutor beside adaptive learning progress graphs"
+                      loading="lazy"
+                      decoding="async"
+                      referrerpolicy="no-referrer"
+                      data-fallback-title="Personalized Learning / Robot Tutor"
+                    />
+                  </div>
+                  <div class="project-card__body">
+                    <div>
+                      <p class="eyebrow">AI Learning Concept</p>
+                      <h3 class="project-card__title">
+                        Personalized Learning / Robot Tutor
+                      </h3>
+                    </div>
+                    <p class="text-muted">
+                      An AI-based learning companion designed to adapt explanations, study
+                      pacing, and practice questions to each learner&rsquo;s progress&mdash;making
+                      self-paced study more interactive and encouraging.
+                    </p>
+                    <ul class="chip-list" aria-label="Technologies used">
+                      <li class="chip chip--neutral">Python</li>
+                      <li class="chip chip--neutral">AI Concepts</li>
+                      <li class="chip chip--neutral">Adaptive UI</li>
+                    </ul>
+                  </div>
+                </div>
+                <footer class="project-card__footer">
+                  <a
+                    href="https://github.com/madhumathi-v"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--soft"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <polyline points="16 18 22 12 16 6" />
+                      <polyline points="8 6 2 12 8 18" />
+                    </svg>
+                    <span>View on GitHub</span>
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn--ghost"
+                    data-project-detail="robot-tutor"
+                    aria-haspopup="dialog"
+                  >
+                    <span>Project Details</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="card card--lift project-card reveal">
+                <div class="project-card__top">
+                  <div class="project-card__media">
+                    <img
+                      src="/src/assets/images/project_finance_tracker_1797703134530.jpg"
+                      alt="Clean showcase of a personal finance tracker interface with spending breakdown charts and monthly cashflow bars"
+                      loading="lazy"
+                      decoding="async"
+                      referrerpolicy="no-referrer"
+                      data-fallback-title="Personal Finance Tracker"
+                    />
+                  </div>
+                  <div class="project-card__body">
+                    <div>
+                      <p class="eyebrow">Money Management Application</p>
+                      <h3 class="project-card__title">Personal Finance Tracker</h3>
+                    </div>
+                    <p class="text-muted">
+                      A clean money management application for logging income and daily
+                      expenses, organizing spending categories, and reviewing monthly budget
+                      summaries at a glance.
+                    </p>
+                    <ul class="chip-list" aria-label="Technologies used">
+                      <li class="chip chip--neutral">HTML</li>
+                      <li class="chip chip--neutral">CSS</li>
+                      <li class="chip chip--neutral">JavaScript</li>
+                      <li class="chip chip--neutral">SQL</li>
+                    </ul>
+                  </div>
+                </div>
+                <footer class="project-card__footer">
+                  <a
+                    href="https://github.com/madhumathi-v"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--soft"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <polyline points="16 18 22 12 16 6" />
+                      <polyline points="8 6 2 12 8 18" />
+                    </svg>
+                    <span>View on GitHub</span>
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn--ghost"
+                    data-project-detail="finance-tracker"
+                    aria-haspopup="dialog"
+                  >
+                    <span>Project Details</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section
+          id="achievements"
+          class="section section--tinted"
+          aria-labelledby="achievements-title"
+        >
+          <div class="container">
+            <div class="section__header reveal">
+              <h2 id="achievements-title" class="section__title">Achievements</h2>
+              <p class="section__subtitle">
+                Milestones across hackathons, open-source programs, and verified coursework.
+              </p>
+            </div>
+
+            <ol class="timeline" aria-label="Achievements timeline">
+              <li class="timeline__item reveal">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <article class="card card--lift achievement-card">
+                  <div class="achievement-card__header">
+                    <h3 class="card__title">Blaze-a-trail 2.0 &mdash; Top 13 Teams</h3>
+                    <span class="chip chip--category">Hackathon Finalist</span>
+                  </div>
+                  <p class="text-muted">
+                    Placed among the top 13 teams in the Blaze-a-trail 2.0 hackathon,
+                    collaborating under time constraints to architect, prototype, and pitch a
+                    working technical solution.
+                  </p>
+                </article>
+              </li>
+
+              <li class="timeline__item reveal">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <article class="card card--lift achievement-card">
+                  <div class="achievement-card__header">
+                    <h3 class="card__title">Open-Source Contributions &mdash; SWoC</h3>
+                    <span class="chip chip--category">Open Source</span>
+                  </div>
+                  <p class="text-muted">
+                    Contributed to community-maintained repositories during Social Winter of
+                    Code (SWoC), shipping bug fixes, UI improvements, and documentation updates
+                    via Git workflows.
+                  </p>
+                </article>
+              </li>
+
+              <li class="timeline__item reveal">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <article class="card card--lift achievement-card">
+                  <div class="achievement-card__header">
+                    <h3 class="card__title">NPTEL Certifications</h3>
+                    <span class="chip chip--category">Verified Coursework</span>
+                  </div>
+                  <p class="text-muted">
+                    Earned proctored NPTEL certifications in core programming and computer
+                    science subjects, reinforcing theoretical fundamentals alongside hands-on
+                    projects.
+                  </p>
+                </article>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- CODING PROFILES SECTION -->
+        <section id="profiles" class="section" aria-labelledby="profiles-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <h2 id="profiles-title" class="section__title">Coding Profiles</h2>
+              <p class="section__subtitle">
+                Where I publish code, collaborate on open-source issues, and practice
+                algorithmic problem solving.
+              </p>
+            </div>
+
+            <div class="profiles-grid">
+              <!-- GitHub Card -->
+              <a
+                href="https://github.com/madhumathi-v"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card card--lift profile-card reveal"
+                aria-label="Visit Madhumathi V on GitHub (opens in a new tab)"
+              >
+                <div class="profile-card__top">
+                  <header class="profile-card__header">
+                    <div class="profile-card__identity">
+                      <span class="profile-card__icon profile-card__icon--primary" aria-hidden="true">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="m18 16 4-4-4-4" />
+                          <path d="m6 8-4 4 4 4" />
+                          <path d="m14.5 4-5 16" />
+                        </svg>
+                      </span>
+                      <div>
+                        <h3 class="card__title">GitHub</h3>
+                        <p class="profile-card__handle">@madhumathi-v</p>
+                      </div>
+                    </div>
+                    <svg
+                      class="profile-card__arrow"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </header>
+
+                  <p class="text-muted">
+                    Source code for personal projects, SWoC open-source pull requests, and
+                    AI/Data Science experiments.
+                  </p>
+                </div>
+
+                <dl class="profile-card__stats">
+                  <div>
+                    <dt class="stat__label">Repositories</dt>
+                    <dd class="stat__value">18+</dd>
+                  </div>
+                  <div>
+                    <dt class="stat__label">Merged PRs</dt>
+                    <dd class="stat__value">12+</dd>
+                  </div>
+                  <div>
+                    <dt class="stat__label">Contributor</dt>
+                    <dd class="stat__value">SWoC</dd>
+                  </div>
+                </dl>
+              </a>
+
+              <!-- LeetCode Card -->
+              <a
+                href="https://leetcode.com/u/madhumathi_v/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card card--lift profile-card reveal"
+                aria-label="Visit Madhumathi V on LeetCode (opens in a new tab)"
+              >
+                <div class="profile-card__top">
+                  <header class="profile-card__header">
+                    <div class="profile-card__identity">
+                      <span class="profile-card__icon profile-card__icon--secondary" aria-hidden="true">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" />
+                          <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
+                        </svg>
+                      </span>
+                      <div>
+                        <h3 class="card__title">LeetCode</h3>
+                        <p class="profile-card__handle">@madhumathi_v</p>
+                      </div>
+                    </div>
+                    <svg
+                      class="profile-card__arrow"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </header>
+
+                  <p class="text-muted">
+                    Consistent practice in arrays, trees, graphs, recursion, and dynamic
+                    programming using Python, Java, and C.
+                  </p>
+                </div>
+
+                <dl class="profile-card__stats">
+                  <div>
+                    <dt class="stat__label">Solved</dt>
+                    <dd class="stat__value">150+</dd>
+                  </div>
+                  <div>
+                    <dt class="stat__label">Focus Area</dt>
+                    <dd class="stat__value">DSA</dd>
+                  </div>
+                  <div>
+                    <dt class="stat__label">Primary</dt>
+                    <dd class="stat__value">Python / Java</dd>
+                  </div>
+                </dl>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section
+          id="contact"
+          class="section section--tinted"
+          aria-labelledby="contact-title"
+        >
+          <div class="container contact-grid">
+            <div class="contact-grid__info reveal">
+              <div class="contact-intro">
+                <h2 id="contact-title" class="section__title">Get In Touch</h2>
+                <p class="text-muted">
+                  I&rsquo;m always glad to connect about software development internships,
+                  open-source collaborations, hackathon teams, or AI &amp; Data Science
+                  projects.
+                </p>
+              </div>
+
+              <div class="social-block">
+                <h3 class="subheading">Connect Online</h3>
+                <div class="social-links">
+                  <a
+                    href="https://github.com/madhumathi-v"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--outline"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <polyline points="16 18 22 12 16 6" />
+                      <polyline points="8 6 2 12 8 18" />
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                  <a
+                    href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--outline"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                      <circle cx="12" cy="7" r="4" />
+                    </svg>
+                    <span>LinkedIn</span>
+                  </a>
+                  <a
+                    href="https://leetcode.com/u/madhumathi_v/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--outline"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" />
+                      <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
+                    </svg>
+                    <span>LeetCode</span>
+                  </a>
+                  <a href="mailto:vmadhumathi05@gmail.com" class="btn btn--outline">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect width="20" height="16" x="2" y="4" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    <span>Email</span>
+                  </a>
+                </div>
+
+                <button
+                  type="button"
+                  id="copy-email-btn"
+                  class="copy-email-btn"
+                  data-email="vmadhumathi05@gmail.com"
+                >
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                  </svg>
+                  <span id="copy-email-label">Copy email address</span>
+                </button>
+                <span class="sr-only" id="copy-email-status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="contact-grid__form reveal">
+              <form id="contact-form" class="card contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="contact-name" class="form-label">Name</label>
+                    <input
+                      id="contact-name"
+                      type="text"
+                      name="name"
+                      required
+                      autocomplete="name"
+                      placeholder="Your name"
+                      class="form-input"
+                      aria-describedby="error-name"
+                    />
+                    <span id="error-name" class="form-error" role="alert" hidden></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="contact-email" class="form-label">Email</label>
+                    <input
+                      id="contact-email"
+                      type="email"
+                      name="email"
+                      required
+                      autocomplete="email"
+                      placeholder="you@domain.com"
+                      class="form-input"
+                      aria-describedby="error-email"
+                    />
+                    <span id="error-email" class="form-error" role="alert" hidden></span>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-subject" class="form-label">Subject</label>
+                  <input
+                    id="contact-subject"
+                    type="text"
+                    name="subject"
+                    required
+                    placeholder="Project collaboration, internship, or hello"
+                    class="form-input"
+                    aria-describedby="error-subject"
+                  />
+                  <span id="error-subject" class="form-error" role="alert" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-message" class="form-label">Message</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Tell me a little about what you have in mind..."
+                    class="form-input form-textarea"
+                    aria-describedby="error-message"
+                  ></textarea>
+                  <span id="error-message" class="form-error" role="alert" hidden></span>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn--primary">
+                    <span>Send Message</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m22 2-7 20-4-9-9-4Z" />
+                      <path d="M22 2 11 13" />
+                    </svg>
+                  </button>
+
+                  <p
+                    id="form-status"
+                    class="form-status"
+                    role="status"
+                    aria-live="polite"
+                    hidden
+                  >
+                    Message prepared &mdash; thank you for reaching out.
+                  </p>
+                </div>
+
+                <div id="form-mailto-wrap" class="form-mailto-wrap" hidden>
+                  <a id="form-mailto-link" href="mailto:vmadhumathi05@gmail.com" class="text-link">
+                    Open this message in your email app &rarr;
+                  </a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        <div class="container site-footer__inner">
+          <div class="footer-brand">
+            <span class="brand__mark brand__mark--sm" aria-hidden="true">M</span>
+            <p class="footer-brand__text">
+              Madhumathi V &middot; AI &amp; Data Science Portfolio
+            </p>
+          </div>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="#hero" class="footer-link">Top</a>
+            <a href="#projects" class="footer-link">Projects</a>
+            <a href="#contact" class="footer-link">Contact</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+
+    <!-- PROJECT DETAIL MODAL -->
+    <div
+      id="project-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-summary"
+      hidden
+    >
+      <div class="modal" role="document">
+        <button
+          type="button"
+          id="modal-close-btn"
+          class="icon-btn modal__close"
+          aria-label="Close project details"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+
+        <div class="modal__media">
+          <img
+            id="modal-image"
+            src="/src/assets/images/project_robot_tutor_1797703133500.jpg"
+            alt=""
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <div class="modal__body">
+          <p id="modal-category" class="eyebrow"></p>
+          <h2 id="modal-title" class="modal__title"></h2>
+          <p id="modal-summary" class="text-muted"></p>
+
+          <div class="modal__section">
+            <h3 class="subheading">Key Highlights</h3>
+            <ul id="modal-highlights" class="modal__highlights"></ul>
+          </div>
+
+          <div class="modal__section">
+            <h3 class="subheading">Tech Stack</h3>
+            <ul id="modal-tags" class="chip-list"></ul>
+          </div>
+
+          <div class="modal__actions">
+            <a
+              id="modal-github-link"
+              href="https://github.com/madhumathi-v"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary"
+            >
+              <span>View on GitHub</span>
+            </a>
+            <button type="button" id="modal-dismiss-btn" class="btn btn--secondary">
+              <span>Close</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
